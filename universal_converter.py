@@ -115,3 +115,5 @@ while True:
         handle_conversion(convert_length,"cm","in")
     elif choice == "5":
         handle_conversion(convert_time,"days","minutes")
+    else:
+        print("Please Choose between 1-5 ")
